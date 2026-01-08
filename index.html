@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fees Management App for Coaching Classes | Free Trial</title>
+    <meta name="description" content="Simple & smart fees management app for coaching institutes. Track fees, expenses & profits easily. Start 7-day free trial.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Fees Management App</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="#features" data-translate="nav_features">Features</a>
+                <a href="#pricing" data-translate="nav_pricing">Pricing</a>
+                <a href="#contact" data-translate="nav_contact">Contact</a>
+            </div>
+            <div class="nav-cta">
+                <div class="lang-switcher">
+                    <select id="languageSelector" onchange="changeLanguage(this.value)">
+                        <option value="en" selected>English</option>
+                        <option value="hi">हिंदी</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary" data-translate="nav_trial_btn">Start Free Trial</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 data-translate="hero_title">Coaching Classes ke liye<br>Fees ka Smart & Tension-Free Solution</h1>
+                    <p data-translate="hero_subtitle">Fees, Students, Expenses aur Reports —<br>sab ek hi jagah, bina Excel ke.</p>
+                    <div class="hero-ctas">
+                        <button class="btn btn-primary btn-large" data-translate="hero_cta_trial">Start 7-Day Free Trial</button>
+                        <button class="btn btn-outline btn-large" data-translate="hero_cta_download">Download App</button>
+                        <button class="btn btn-whatsapp btn-large pulse-animation" data-translate="hero_cta_whatsapp">WhatsApp Demo</button>
+                    </div>
+                    <div class="trust-badges">
+                                    <div class="trust-badge">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>500+ Coaching Owners</span>
+                                    </div>
+                                    <div class="trust-badge">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Secure Cloud Data</span>
+                                    </div>
+                                    <div class="trust-badge">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span>Made for Indian Coaching Classes</span>
+                                    </div>
+                                </div>
+                </div>
+                <div class="hero-image">
+                    <div class="dashboard-container">
+                                    <img src="images/dashboard.jpg" alt="Fees Management App Dashboard" class="app-screenshot tilted">
+                                    <div class="highlight-label pending-fees">Pending Fees</div>
+                                    <div class="highlight-label monthly-collection">Monthly Collection</div>
+                                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section id="problem" class="problem-section">
+        <div class="container">
+            <h2 data-translate="problem_heading">Fees ka hisaab rakhna mushkil ho gaya hai?</h2>
+                        <p class="problem-supporting-text">Agar ye problems aap face kar rahe ho,<br>toh FeesApp aapke liye hi bana hai.</p>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <i class="fas fa-book problem-icon"></i>
+                    <h3 data-translate="problem_diary">Diary, Excel aur WhatsApp sab mix ho gaya hai</h3>
+                    <p data-translate="problem_desc1">Important information scattered across different platforms</p>
+                </div>
+                <div class="problem-card">
+                    <i class="fas fa-clock problem-icon"></i>
+                    <h3 data-translate="problem_pending">Pending fees yaad nahi rehti</h3>
+                    <p data-translate="problem_desc2">Difficulty tracking which students haven't paid</p>
+                </div>
+                <div class="problem-card">
+                    <i class="fas fa-file-invoice problem-icon"></i>
+                    <h3 data-translate="problem_receipt">Parents baar-baar receipt maangte hain</h3>
+                    <p data-translate="problem_desc3">Constant requests for fee receipts from parents</p>
+                </div>
+                <div class="problem-card">
+                    <i class="fas fa-chart-line problem-icon"></i>
+                    <h3 data-translate="problem_profit">Monthly profit clear nahi hota</h3>
+                    <p data-translate="problem_desc4">Hard to calculate actual profits and expenses</p>
+                </div>
+            </div>
+            <div class="problem-visual">
+                <img src="images/teacher.jpg" alt="Confused Teacher with paperwork">
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section id="solution" class="solution-section">
+        <div class="container">
+            <h2 data-translate="solution_heading">Ek App, Poora Control</h2>
+            <p class="solution-description" data-translate="solution_desc">A smart Fees Management App jo coaching owners ko daily fees, students aur expenses ka complete control deta hai.</p>
+                        <p class="authority-line">FeesApp coaching owners ka daily 1–2 ghante ka kaam<br>sirf 10 minute me complete kar deta hai.</p>
+            
+            <div class="features-grid">
+                <div class="feature-card featured">
+                    <i class="fas fa-chart-bar feature-icon"></i>
+                    <h3 data-translate="feature_dashboard">Live Dashboard</h3>
+                    <p data-translate="feature_dashboard_desc">Total, Pending, Collection</p>
+                    <div class="most-used-tag">Most Used</div>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-file-pdf feature-icon"></i>
+                    <h3 data-translate="feature_receipts">Professional Fee Receipts</h3>
+                    <p data-translate="feature_receipts_desc">PDF</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-user-graduate feature-icon"></i>
+                    <h3 data-translate="feature_tracking">Student-wise Fee Tracking</h3>
+                    <p data-translate="feature_tracking_desc">Individual student records</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-calculator feature-icon"></i>
+                    <h3 data-translate="feature_expense">Expense & Profit Analysis</h3>
+                    <p data-translate="feature_expense_desc">Track expenses and calculate profits</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-cloud feature-icon"></i>
+                    <h3 data-translate="feature_cloud">Cloud Safe Data</h3>
+                    <p data-translate="feature_cloud_desc">Secure cloud storage</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-file-alt feature-icon"></i>
+                    <h3 data-translate="feature_reports">Monthly & Yearly Reports</h3>
+                    <p data-translate="feature_reports_desc">Detailed financial reports</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Features Grid -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 data-translate="features_heading">App ke Important Features</h2>
+            <div class="key-features-grid">
+                <div class="key-feature-card">
+                    <i class="fas fa-users key-feature-icon"></i>
+                    <h3 data-translate="feature_students">Total Students & Fees Overview</h3>
+                    <p data-translate="feature_students_desc">Complete view of all students and their fee status</p>
+                </div>
+                <div class="key-feature-card featured">
+                    <i class="fas fa-exclamation-triangle key-feature-icon"></i>
+                    <h3 data-translate="feature_pending">Pending Fees Highlight</h3>
+                    <p data-translate="feature_pending_desc">Clear indication of outstanding payments</p>
+                    <div class="most-used-tag">Most Used</div>
+                </div>
+                <div class="key-feature-card featured">
+                    <i class="fas fa-chart-pie key-feature-icon"></i>
+                    <h3 data-translate="feature_collection">Monthly Collection Graph</h3>
+                    <p data-translate="feature_collection_desc">Visual representation of fee collections</p>
+                    <div class="most-used-tag">Most Used</div>
+                </div>
+                <div class="key-feature-card">
+                    <i class="fas fa-trending-down key-feature-icon"></i>
+                    <h3 data-translate="feature_expense_trend">Expense Trend Analysis</h3>
+                    <p data-translate="feature_expense_trend_desc">Track and analyze expenses over time</p>
+                </div>
+                <div class="key-feature-card">
+                    <i class="fas fa-print key-feature-icon"></i>
+                    <h3 data-translate="feature_printable">Printable Receipts</h3>
+                    <p data-translate="feature_printable_desc">Professional receipts for parents</p>
+                </div>
+                <div class="key-feature-card">
+                    <i class="fas fa-calendar-alt key-feature-icon"></i>
+                    <h3 data-translate="feature_attendance">Attendance & Salary</h3>
+                    <p data-translate="feature_attendance_desc">Track attendance and manage salaries</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <h2 data-translate="pricing_heading">Simple & Affordable Pricing</h2>
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3 data-translate="pricing_plan">Monthly Plan</h3>
+                    <div class="price-group">
+                                        <div class="price" data-translate="pricing_price">₹499 <span data-translate="pricing_per_month">/ month</span></div>
+                                        <div class="price-sub">Sirf ₹16 per day<br>(ek student ki fees se bhi kam)</div>
+                                    </div>
+                    <div class="risk-free-message">No Credit Card Required for Free Trial</div>
+                </div>
+                <div class="pricing-features">
+                    <p><i class="fas fa-check"></i> <span data-translate="pricing_unlimited">Unlimited Students</span></p>
+                    <p><i class="fas fa-check"></i> <span data-translate="pricing_reports">All Reports</span></p>
+                    <p><i class="fas fa-check"></i> <span data-translate="pricing_receipts">Receipt Printing</span></p>
+                    <p><i class="fas fa-check"></i> <span data-translate="pricing_support">WhatsApp Support</span></p>
+                    <p><i class="fas fa-check"></i> <span data-translate="pricing_cancel">Cancel Anytime</span></p>
+                </div>
+                <button class="btn btn-primary btn-large btn-large-cta" data-translate="pricing_cta">Start Free Trial</button>
+                                <p class="micro-text">Cancel anytime from app settings</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Preview Section -->
+    <section id="preview" class="preview-section">
+        <div class="container">
+            <h2 data-translate="preview_heading">App Kaise Kaam Karta Hai</h2>
+            <div class="app-preview-grid">
+                <div class="preview-card">
+                    <div class="step-number">1️⃣</div>
+                    <img src="https://via.placeholder.com/300x500/4f46e5/ffffff?text=Dashboard" alt="Dashboard Screen">
+                    <h3 data-translate="preview_dashboard">Dashboard</h3>
+                    <p data-translate="preview_dashboard_desc">Fees ka live overview</p>
+                </div>
+                <div class="preview-card">
+                    <div class="step-number">2️⃣</div>
+                    <img src="https://via.placeholder.com/300x500/10b981/ffffff?text=Receipt" alt="Fee Receipt Screen">
+                    <h3 data-translate="preview_receipt">Fee Receipt</h3>
+                    <p data-translate="preview_receipt_desc">Parents ko turant receipt</p>
+                </div>
+                <div class="preview-card">
+                    <div class="step-number">3️⃣</div>
+                    <img src="https://via.placeholder.com/300x500/f59e0b/ffffff?text=Expenses" alt="Expense Page">
+                    <h3 data-translate="preview_expense">Expenses</h3>
+                    <p data-translate="preview_expense_desc">Profit clearly dikhe</p>
+                </div>
+                <div class="preview-card">
+                    <div class="step-number">4️⃣</div>
+                    <img src="https://via.placeholder.com/300x500/8b5cf6/ffffff?text=Student" alt="Student Profile Page">
+                    <h3 data-translate="preview_student">Student Profile</h3>
+                    <p data-translate="preview_student_desc">Har student ka complete record</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <h2 data-translate="testimonials_heading">Coaching Owners kya kehte hain?</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                                        <span>⭐⭐⭐⭐⭐</span>
+                                    </div>
+                                    <p data-translate="testimonial_1">“Ab fees ka tension khatam. Pending aur profit dono clear dikhte hain.”</p>
+                    <div class="testimonial-author">
+                        <h4 class="verified-owner" data-translate="testimonial_author_1">Verified Coaching Owner</h4>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p data-translate="testimonial_2">“Fees tracking time 70% kam ho gaya.”</p>
+                    <div class="testimonial-author">
+                        <h4 data-translate="testimonial_author_2">— Tuition Center, Delhi</h4>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p data-translate="testimonial_3">“Profit calculation aur expense tracking ke liye perfect hai.”</p>
+                    <div class="testimonial-author">
+                        <h4 data-translate="testimonial_author_3">— Institute Owner, Karnataka</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="cta" class="cta-section">
+        <div class="container">
+            <h2 data-translate="cta_heading">Aaj hi Free Trial shuru karein<br>aur fees ka tension khatam karein</h2>
+            <div class="cta-buttons">
+                <button class="btn btn-primary btn-large" data-translate="cta_btn_trial">Start Free Trial</button>
+                <button class="btn btn-outline btn-large" data-translate="cta_btn_download">Download App</button>
+                <button class="btn btn-whatsapp btn-large" data-translate="cta_btn_support">WhatsApp Support</button>
+            </div>
+            <p class="reassurance-text">7 din baad automatically upgrade nahi hota</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Fees Management App</h3>
+                    <p>Smart fees management for coaching classes</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer_quicklinks">Quick Links</h4>
+                    <ul>
+                        <li><a href="#features" data-translate="nav_features">Features</a></li>
+                        <li><a href="#pricing" data-translate="nav_pricing">Pricing</a></li>
+                        <li><a href="#preview" data-translate="footer_preview">App Preview</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer_legal">Legal</h4>
+                    <ul>
+                        <li><a href="#" data-translate="footer_about">About Fees Management App</a></li>
+                        <li><a href="#" data-translate="footer_privacy">Privacy Policy</a></li>
+                        <li><a href="#" data-translate="footer_terms">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer_contact">Contact</h4>
+                    <ul>
+                        <li><a href="#" data-translate="footer_support">WhatsApp Support</a></li>
+                        <li><a href="#" data-translate="footer_email">Email Support</a></li>
+                        <li><a href="#" data-translate="footer_call">Call Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="trust-signals">
+                    <div class="trust-signal">
+                        <i class="fas fa-lock"></i>
+                        <span>Your data is secure & encrypted</span>
+                    </div>
+                    <div class="trust-signal">
+                        <i class="fas fa-flag"></i>
+                        <span>Made for Indian Coaching Classes</span>
+                    </div>
+                </div>
+                <p data-translate="footer_copyright">&copy; 2026 Fees Management App. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="sticky-trial" data-translate="nav_trial_btn">Start Free Trial</button>
+<button class="floating-whatsapp" onclick="window.open('https://wa.me/919999999999?text=Hello,%20I%20am%20interested%20in%20the%20Fees%20Management%20App.', '_blank');">
+    <i class="fab fa-whatsapp"></i>
+</button>
+<script src="script.js"></script>
+</body>
+</html>
